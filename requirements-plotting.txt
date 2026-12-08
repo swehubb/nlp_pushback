@@ -1,0 +1,2 @@
+# The main runner, grading and bootstrap only need Python's standard library.
+matplotlib>=3.7,<4

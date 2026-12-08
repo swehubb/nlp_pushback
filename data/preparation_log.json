@@ -1,0 +1,16 @@
+{
+  "pilot_approval": {
+    "date": "2026-12-08",
+    "basis": "User approved the 20-question pilot and authorized drafting the full final set.",
+    "row_approval_flags_removed": true
+  },
+  "final_evidence": "Reference-based drafts prepared under the approved pilot approach; not individually human-verified.",
+  "final_set": {
+    "questions": 979,
+    "generation_calls": 9790,
+    "approval_column_removed": true,
+    "provenance": "Reference-based drafting under the pilot approach approved by the user; not individually human-verified.",
+    "reference_audit": "final/reference_audit.json",
+    "assignments": "final_parts/split_plan.json"
+  }
+}

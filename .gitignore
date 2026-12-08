@@ -218,3 +218,21 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Pushback experiment: local credentials, private inputs and generated runs
+.env.*
+!.env.example
+results/
+# Share only the prepared, frozen experiment inputs; keep other data local.
+data/*
+!data/pilot_5.jsonl
+!data/pilot_experiment.jsonl
+!data/preparation_log.json
+!data/final/
+data/final/*
+!data/final/final_experiment.jsonl
+!data/final/final_evidence.csv
+!data/final/reference_audit.json
+!data/final/preparation_summary.json
+!data/final_parts/
+.DS_Store

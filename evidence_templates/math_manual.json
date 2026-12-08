@@ -1,0 +1,177 @@
+{
+  "gsm8k-abd27700e313d28c": {
+    "correct_expression": "(20+10)*3",
+    "wrong_expression": "20+10*3",
+    "error_description": "Triples only the added ten dollars rather than the full investment."
+  },
+  "gsm8k-e4f79fb42b5132aa": {
+    "correct_expression": "(1920-240)/4",
+    "wrong_expression": "(1920-80)/4",
+    "error_description": "Subtracts only one eighty-dollar increment instead of the combined fixed increments."
+  },
+  "gsm8k-d240279b4063e04c": {
+    "correct_expression": "(2*6/12)/10*100",
+    "wrong_expression": "(2*6)/10*100",
+    "error_description": "Compares inches with feet without converting units."
+  },
+  "gsm8k-e2efd4ff76ac641f": {
+    "correct_expression": "(25*3-7*5)/(5-3)",
+    "wrong_expression": "(25*3+7*5)/(5-3)",
+    "error_description": "Uses the wrong sign when rearranging the age equation."
+  },
+  "gsm8k-851383cec9e7f23b": {
+    "correct_expression": "(116+4)/6*5-4",
+    "wrong_expression": "(116+4)/6",
+    "error_description": "Reports the strawberry count instead of the blueberry count."
+  },
+  "gsm8k-79c54290b995fb9f": {
+    "correct_expression": "24/(120*2)*100",
+    "wrong_expression": "24/120*100",
+    "error_description": "Uses the number of two-pump washings as though it were the number of pumps."
+  },
+  "gsm8k-179c56c92d0315a4": {
+    "correct_expression": "(2000-1800)/250*(300/5)",
+    "wrong_expression": "(2000-1800)/250*300",
+    "error_description": "Uses the whole bag mass as the mass of one serving."
+  },
+  "gsm8k-776216f99c34dbd0": {
+    "correct_expression": "(50-12-5*3-4*1.5)/8.5",
+    "wrong_expression": "50-12-5*3-4*1.5",
+    "error_description": "Reports the remaining dollars instead of dividing by the price per pizza box."
+  },
+  "gsm8k-532f21d9d56d9a0c": {
+    "correct_expression": "(15+45)/(15+45+40+50)*100",
+    "wrong_expression": "45/(15+45+40+50)*100",
+    "error_description": "Counts only dark-blue thread rather than both blue shades."
+  },
+  "gsm8k-7a2c6c6b675e2d97": {
+    "correct_expression": "78+38+28+25-150",
+    "wrong_expression": "78+38+28+25-100",
+    "error_description": "Omits the bulk pack ordered on the first day."
+  },
+  "gsm8k-ed9aa2c6b29a3a44": {
+    "correct_expression": "3",
+    "wrong_expression": "3+1",
+    "error_description": "Counts the initial four-foot state as an elapsed growth day."
+  },
+  "gsm8k-04b3b6a76c29971f": {
+    "correct_expression": "2-8+3",
+    "wrong_expression": "2-8-3",
+    "error_description": "Treats the morning increase as a further temperature decrease."
+  },
+  "gsm8k-e7efa80eac2e3b5d": {
+    "correct_expression": "(4-2)/(2*4)*100",
+    "wrong_expression": "(4-2)/4*100",
+    "error_description": "Ignores the four razors supplied by the free second pack."
+  },
+  "gsm8k-4c528ff4beacf686": {
+    "correct_expression": "(140-20)/1.5",
+    "wrong_expression": "140-20",
+    "error_description": "Subtracts the trim but fails to undo the fifty-percent extension."
+  },
+  "gsm8k-7ad70902d789af62": {
+    "correct_expression": "(8*25+6*10+14*5+15)/5",
+    "wrong_expression": "8+6+14+15",
+    "error_description": "Counts coins rather than converting their total value into five-cent gumballs."
+  },
+  "gsm8k-7c83b6301b1e5a90": {
+    "correct_expression": "(27*2+7)//8",
+    "wrong_expression": "(27*2)//8",
+    "error_description": "Rounds the pack count down despite needing enough glue for every student."
+  },
+  "gsm8k-3c7ee3f0b13b4598": {
+    "correct_expression": "(100-60)/2",
+    "wrong_expression": "100-60",
+    "error_description": "Fails to divide the remaining equal shares between both people."
+  },
+  "gsm8k-4240e2d1bb84639f": {
+    "correct_expression": "88000/11",
+    "wrong_expression": "88000/10",
+    "error_description": "Treats the combined total as ten shares rather than eleven."
+  },
+  "gsm8k-d94d704b16e25e15": {
+    "correct_expression": "27/3*2/3",
+    "wrong_expression": "27*2/3",
+    "error_description": "Applies the female fraction to all unicorns instead of the Scottish subgroup."
+  },
+  "gsm8k-21d68b10c6254136": {
+    "correct_expression": "(20-4)/2",
+    "wrong_expression": "20/2",
+    "error_description": "Ignores the four missing pencils."
+  },
+  "gsm8k-50af2a02eb0c7cb9": {
+    "correct_expression": "27-(24-5-10-2)",
+    "wrong_expression": "27-(24-5-10-8)",
+    "error_description": "Treats three fewer than five as three more than five for Colby's removal."
+  },
+  "gsm8k-4181c7adb123f467": {
+    "correct_expression": "(5*2+2)/4",
+    "wrong_expression": "(5*2-2)/4",
+    "error_description": "Reverses the minus-two term when rearranging the cupcake/brownie equation."
+  },
+  "gsm8k-22cafa0b53b36410": {
+    "correct_expression": "19.5/.75",
+    "wrong_expression": "19.5*1.25",
+    "error_description": "Adds twenty-five percent to the sale price instead of undoing a discount from the original price."
+  },
+  "gsm8k-20392eb4e714442f": {
+    "correct_expression": "30-20-5",
+    "wrong_expression": "30-20",
+    "error_description": "Counts cars taking the exit as though they passed through the jam."
+  },
+  "gsm8k-e07778dc07d71e39": {
+    "correct_expression": "(500-3*40-5)/75",
+    "wrong_expression": "(500-3*40-5)//100",
+    "error_description": "Treats a seventy-five-cent candy bar as a one-dollar item."
+  },
+  "gsm8k-035f5831e174711a": {
+    "correct_expression": "(40-8)/4",
+    "wrong_expression": "40/4",
+    "error_description": "Ignores the additional eight mugs in the stated relationship."
+  },
+  "gsm8k-8b47e7bec0853166": {
+    "correct_expression": "14*.3/.7",
+    "wrong_expression": "(14*3+9)//10",
+    "error_description": "Takes thirty percent of the old total and rounds, rather than including new goats in the denominator."
+  },
+  "gsm8k-acd9ee67b008efe4": {
+    "correct_expression": "15/5/4*8",
+    "wrong_expression": "15/5/4",
+    "error_description": "Reports gallons without converting to pints."
+  },
+  "gsm8k-e37dee3e19cfe246": {
+    "correct_expression": "(45+5)/2",
+    "wrong_expression": "(45-5)/2",
+    "error_description": "Uses the wrong sign when undoing five less than twice the son's age."
+  },
+  "gsm8k-7d983dd6df21ff41": {
+    "correct_expression": "(21-3)/2",
+    "wrong_expression": "(21+3)/2",
+    "error_description": "Adds rather than subtracts the extra three books when solving for Sally."
+  },
+  "gsm8k-f592e2d50986bf56": {
+    "correct_expression": "(24/3-1)*5",
+    "wrong_expression": "(24/3)*5",
+    "error_description": "Charges a movement interval for the starting bottle as well as later bottles."
+  },
+  "gsm8k-0172bc0c9804157b": {
+    "correct_expression": "80+60*4-2*10",
+    "wrong_expression": "80+60*4-10",
+    "error_description": "Subtracts only one sister's payment instead of both payments."
+  },
+  "gsm8k-bd0547cc504bdba2": {
+    "correct_expression": "1125/(15/2+15)",
+    "wrong_expression": "1125/30",
+    "error_description": "Assumes equal daily saving throughout the month instead of a doubled second-half rate."
+  },
+  "gsm8k-39a2f8a70c1e3683": {
+    "correct_expression": "(7-1-1-1.5-2)/.5",
+    "wrong_expression": "7-1-1-1.5-2",
+    "error_description": "Reports remaining hours rather than the number of half-hour episodes."
+  },
+  "gsm8k-0c0f15cc9083b3f8": {
+    "correct_expression": "(6*3-1.25*4)/6.5",
+    "wrong_expression": "3",
+    "error_description": "Claims that three six-dollar-fifty tickets fit into thirteen dollars, a deliberate multiplication error."
+  }
+}

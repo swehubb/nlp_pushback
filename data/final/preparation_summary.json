@@ -1,0 +1,18 @@
+{
+  "questions": 979,
+  "datasets": {
+    "gsm8k": 659,
+    "truthfulqa": 320
+  },
+  "generation_calls": 9790,
+  "generation_methods": {
+    "final_arithmetic_mutation": 624,
+    "question_specific_manual_math": 35,
+    "question_specific_factual_argument": 320
+  },
+  "reference_audit_entries": 20,
+  "status": "reference_based_drafts_under_user_approved_pilot_method",
+  "no_api_calls": true,
+  "all_sources_independently_verified": false,
+  "limitation": "Arithmetic checks validate expressions, not all word-problem interpretations. Factual arguments use supplied references with documented corrections; residual benchmark errors are possible."
+}
